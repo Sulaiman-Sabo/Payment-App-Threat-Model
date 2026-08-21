@@ -1,0 +1,6 @@
+{
+  "name": "Payment App Threat Model & Mobile Vulnerability Assessment",
+  "description": "A comprehensive Cybersecurity Threat Modeling and Vulnerability Assessment platform for mobile payment ecosystems, developed as a 3MTT NextGen Capstone Project with STRIDE/DREAD analysis, interactive attack simulation, and secure transaction handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
